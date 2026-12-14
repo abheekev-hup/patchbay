@@ -32,6 +32,6 @@ Patchbay can process routed audio through a virtual cable before sending it to a
 ## Technology
 Patchbay uses PySide6 for the interface, PyCaw and COMTypes for Windows audio integration, Psutil for process detection, NumPy and SciPy for DSP, and Sounddevice for WASAPI streaming.
 ## How to run?
-- pip install -r requirment.text
+- pip install -r requirements.txt
 - python patchbay.py
-- 
+Run this code on your computer terminal.
